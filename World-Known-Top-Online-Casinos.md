@@ -4,7 +4,7 @@ The phases towards the top set of on line casinos generally are changed. The cas
 
 Brilliant case of the most respected and famous casinos may possibly easily be Online Vegas whose recognition fits to the recognition of actual Vegas. Over 100 on line casino activities include Blackjack, Slots, Craps, Baccarat, different kinds of Poker and give you a Pleasant Bonus of $5000, which you can apply over first 10 bets. They accept Credit and Debit Cards, e-wallets and different types of payment.
 
-Super Slots propose more than 85 activities, free computer [เอเย่นต์ คาสิโน](https://lavagame168.com/) software, normal tournaments weekly and 24/7 customer support. Besides they accept the numerous types of cost and accept US players.
+Super Slots propose more than 85 activities, free computer **[คาสิโน png](https://lavagame168.com/)** software, normal tournaments weekly and 24/7 customer support. Besides they accept the numerous types of cost and accept US players.
 
 Another one is Billionaire Casino that provides $1000 welcome bonus and has 97,5% of payout and was selected as the most effective casino for their utmost graphics.
 
